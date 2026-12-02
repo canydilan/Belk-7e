@@ -62,6 +62,26 @@
   nav button.back{font-weight:normal;color:#444}
   nav span{font-size:20px}
   nav svg{width:20px;height:34px}
+
+  /* short embed frames (e.g. LMS editors): compact layout so little or no scrolling is needed */
+  @media (max-height:700px) and (min-width:701px){
+    body{font-size:15px;line-height:1.35}
+    .fig{min-height:0;border-top-width:6px;padding-bottom:6px}
+    header{padding:8px 0 6px}header h1{font-size:19px}header svg{width:26px;height:26px}
+    .prog{margin-top:8px}.prog i{width:30px;height:9px}
+    main{padding:8px 14px 0}p{margin:0 0 7px}hr.teal{margin:2px 0 8px}
+    .p1{margin-top:2px}.p1 .imgbtn{max-width:480px}.p1.rev .imgbtn{max-width:56%;flex:0 0 56%}
+    .pie-box{flex:0 0 26%}
+    .sim{gap:16px;justify-content:center}.sim .left{flex:1 1 58%;max-width:58%}.sim .right{flex:0 0 26%}
+    .boxes{height:34px}.boxes input{width:18px;height:18px}.boxes label{top:2px;font-size:11px}
+    button.reset{padding:2px 16px;font-size:14px}
+    .q h2{font-size:19px;margin-bottom:2px;padding:0 0 3px}
+    .q .crop{max-width:300px}.q p{margin-top:6px!important}
+    .opt{padding:6px 12px;margin:6px 4px;gap:10px}.opt input{width:18px;height:18px}
+    .sub{margin:8px auto 6px;padding:6px 30px;font-size:16px}
+    .fb{min-height:0;padding-top:6px}
+    nav{padding:6px 0 2px;gap:22px}nav button,nav span{font-size:17px}nav svg{width:15px;height:26px}
+  }
   @media(max-width:700px){body{font-size:16px}header h1{font-size:19px}.prog i{width:20px}.p1.rev,.sim{flex-direction:column}.p1.rev .imgbtn{max-width:100%;flex:none}.pie-box,.sim .right{flex:none;width:70%}.boxes label{font-size:10px}}
 </style>
 </head>
